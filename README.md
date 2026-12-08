@@ -141,3 +141,6 @@ Before production use, verify:
 ## License
 
 Add your preferred license here before public distribution.
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
